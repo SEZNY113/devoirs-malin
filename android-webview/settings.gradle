@@ -1,0 +1,2 @@
+rootProject.name = "CahierMalinAPK"
+include ':app'

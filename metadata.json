@@ -1,0 +1,6 @@
+{
+  "name": "Cahier Malin",
+  "description": "Application légère d'aide aux devoirs du CE2 à la 3ème (QCM, cases à cocher, écriture et voix) propulsée par l'API gratuite Google AI Studio, installable sur Android.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
